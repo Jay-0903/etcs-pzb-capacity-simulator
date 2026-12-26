@@ -1,4 +1,4 @@
-# etcs-pzb-capacity-simulator
+
 # ETCS Level 2 vs. Legacy PZB Capacity Simulator
 
 An interactive Python & Streamlit engineering tool comparing braking curves, minimum safe headways, and theoretical corridor capacity across **Legacy PZB 90 / Ks**, **ETCS Level 2 (Fixed Block)**, and **ETCS Level 2 (Moving Block)**—modeled on **ERA Subset-026** longitudinal deceleration principles.
