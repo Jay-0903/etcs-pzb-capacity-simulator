@@ -21,6 +21,8 @@ An interactive Python & Streamlit engineering tool comparing braking curves, min
 ```bash
 pip install -r requirements.txt
 streamlit run src/app.py
+```
 
+## Visuals
 ![Braking Curves](plots/etcs_vs_pzb_braking_curves.png)
 ![Capacity Comparison](plots/capacity_comparison.png)
