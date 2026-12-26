@@ -7,8 +7,8 @@ An interactive Python & Streamlit engineering tool comparing braking curves, min
 | Train Profile | Operating Speed | PZB/Ks Braking Distance | ETCS L2 Braking Distance | PZB/Ks Capacity | ETCS L2 Capacity | Moving Block Capacity |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **ICE 3 (High-Speed)** | 300 km/h | 5,996 m | 4,256 m (-29.0%) | 33.7 trains/h | 45.1 trains/h (+33.6%) | 53.0 trains/h |
-| **Regional EMU (Desiro)** | 160 km/h | — | — | 37.3 trains/h | 50.4 trains/h (+35.1%) | 73.5 trains/h |
-| **Heavy Freight** | 100 km/h | — | — | 25.0 trains/h | 31.6 trains/h (+26.4%) | 46.3 trains/h |
+| **Regional EMU (Desiro)** | 160 km/h | 1,927 m | 1,329 m | 37.3 trains/h | 50.4 trains/h (+35.1%) | 73.5 trains/h |
+| **Heavy Freight** | 100 km/h | 1,332 m | 1,006 m | 25.0 trains/h | 31.6 trains/h (+26.4%) | 46.3 trains/h |
 
 ## Project Structure
 - `docs/01_pzb_vs_etcs_summary.md` — Architecture & German terminology comparison (*Fahrerlaubnis*, *Bremskurven*, *Gleismagnete*, *RBC*)
